@@ -35,4 +35,4 @@
 * [setRead() は get○○() と同様の理由でよくないです！
 read というプロパティにセットするセッターに見えるので、 setupForRead() のようにするといい](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615639849)
 * [if isRead == true {} は if isRead {} のように](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615668658)
-* [プロジェクトによって使っているCocoaPodsのバージョンが異なるため、Bundlerで管理する必要があり](https://github.com/sachiko-kame/architecture_iOS/issues#issue-405436262)
+* [プロジェクトによって使っているCocoaPodsのバージョンが異なるため、Bundlerで管理する必要があり](https://github.com/sachiko-kame/architecture_iOS/pull/3#issue-405436262)
