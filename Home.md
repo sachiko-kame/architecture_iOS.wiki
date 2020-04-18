@@ -10,6 +10,8 @@
 ×　class ViewController: UIViewController<br>
 ○　final class ViewController: UIViewController<br>
 
+* **変更しないプロパティは`let`に**
+
 * sample2
 * sample3
 * sample4
