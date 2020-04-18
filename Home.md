@@ -7,13 +7,9 @@
 ## コード規約
 
 * **継承されていないclassには`final`をつける** [[規約1詳細](https://github.com/sachiko-kame/architecture_iOS/wiki/%E8%A6%8F%E7%B4%841%E8%A9%B3%E7%B4%B0)]<br>
-×　class ViewController: UIViewController<br>
-○　final class ViewController: UIViewController<br>
-
 * **変更しないプロパティは`let`に**
-
 * **`if isRead == true` でなく `if isRead`**
-* sample
+* **アクセス修飾子`private`出来るものは必須でつける**
 * sample
 
 ## その他の決め事
