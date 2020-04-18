@@ -19,6 +19,13 @@
 * sample3
 * sample4
 
+## その他の決め事
+
+* sample1
+* sample2
+* sample3
+* sample4
+
 ## 指摘まとめ
 
 * sample1
