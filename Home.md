@@ -14,7 +14,7 @@
 
 ## その他の決め事
 
-* cocoapodの管理方法
+* cocoapodの管理方法[[その他の決め事1詳細](https://github.com/sachiko-kame/architecture_iOS/wiki/%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E6%B1%BA%E3%82%81%E4%BA%8B1%E8%A9%B3%E7%B4%B0)]
 * sample
 * sample
 * sample
