@@ -26,7 +26,7 @@
 * [継承されていないクラスには何も考えずに final を](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615156229)
 * [変更しないプロパティは var でなく let に](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615158822)
 * [UI部品はできる限りInitialization Closureを使って初期化](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615159519)
-* [https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615161492](2つのことを行っているので、メソッドを分ける)
+* [2つのことを行っているので、メソッドを分ける](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615161492)
 * [Viewに分岐（if, switch）を入れたくない](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615303338)
 * [MVPだったらView以外で import UIKit するのはよくないです。import Foundation で](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615304446)
 * [numberOfItems より普通に itemCount](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615305231)
