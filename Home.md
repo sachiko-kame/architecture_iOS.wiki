@@ -13,15 +13,15 @@
 * **変更しないプロパティは`let`に**
 
 * **`if isRead == true` でなく `if isRead`**
-* sample3
-* sample4
+* sample
+* sample
 
 ## その他の決め事
 
-* sample1
-* sample2
-* sample3
-* sample4
+* sample
+* sample
+* sample
+* sample
 
 ## 指摘まとめ
 
