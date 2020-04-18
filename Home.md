@@ -33,10 +33,9 @@
 * [@IBOutlet や @IBAction には基本 private を付けて、外部からのアクセスを防ぐと、UIが外から変更されないことが保証](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615319787)
 * [ここでcellに分岐が入るのが気になり](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615320795)
 * [get○○() はゲッターにしか付けたくないので、 loadItem() や fetchItem() など](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615324641)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* [get○○() はゲッターにしか付けたくないので、 loadItem() や fetchItem() などのほうがいい](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615358242)
+* [DispatchQueue.main.asyncはViewで](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615531652)
+* [setRead() は get○○() と同様の理由でよくないです！
+read というプロパティにセットするセッターに見えるので、 setupForRead() のようにするといい](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615639849)
+* [if isRead == true {} は if isRead {} のように](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615668658)
+* [プロジェクトによって使っているCocoaPodsのバージョンが異なるため、Bundlerで管理する必要があり](https://github.com/sachiko-kame/architecture_iOS/issues#issue-405436262)
