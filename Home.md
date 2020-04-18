@@ -14,7 +14,7 @@
 
 ## その他の決め事
 
-* sample
+* cocoapodの管理方法
 * sample
 * sample
 * sample
