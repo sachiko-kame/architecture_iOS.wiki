@@ -23,7 +23,20 @@
 
 ## 指摘まとめ
 
-* sample1
-* sample2
-* sample3
-* sample4
+* [継承されていないクラスには何も考えずに final を](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615156229)
+* [変更しないプロパティは var でなく let に](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615158822)
+* [UI部品はできる限りInitialization Closureを使って初期化](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615159519)
+* [https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615161492](2つのことを行っているので、メソッドを分ける)
+* [Viewに分岐（if, switch）を入れたくない](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615303338)
+* [MVPだったらView以外で import UIKit するのはよくないです。import Foundation で](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615304446)
+* [numberOfItems より普通に itemCount](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615305231)
+* [@IBOutlet や @IBAction には基本 private を付けて、外部からのアクセスを防ぐと、UIが外から変更されないことが保証](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615319787)
+* [ここでcellに分岐が入るのが気になり](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615320795)
+* [get○○() はゲッターにしか付けたくないので、 loadItem() や fetchItem() など](https://github.com/sachiko-kame/architecture_iOS/issues/2#issuecomment-615324641)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
