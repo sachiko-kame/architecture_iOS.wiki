@@ -12,7 +12,7 @@
 
 * **変更しないプロパティは`let`に**
 
-* sample2
+* **`if isRead == true` でなく `if isRead`**
 * sample3
 * sample4
 
